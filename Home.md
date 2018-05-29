@@ -6,7 +6,9 @@ AutoGG
 AutoName
 ReportExpired
 NotAloneAfk
-KeepPlayingAndNoBodyKillYou(MadeBy:Radbodmcraft)
+KeepAfkingAndNoBodyKillYou(MadeBy:Radbodmcraft)
 TheMouseDelayHasBeenDead
+ReplyMod
+AdvancedCapeMod
 ProGramers:
 Radbodmcraft[GitHub](Github.com/Radbodmcraft)[Hypixel ](Hypixel.net/Radbodmcraft)
