@@ -11,4 +11,4 @@ TheMouseDelayHasBeenDead
 ReplyMod
 AdvancedCapeMod
 ProGramers:
-Radbodmcraft[GitHub](Github.com/Radbodmcraft)[Hypixel ](Hypixel.net/Radbodmcraft)
+Radbodmcraft[GitHub](Github.com/Radbodmcraft)  [Hypixel ](Hypixel.net/Radbodmcraft)
